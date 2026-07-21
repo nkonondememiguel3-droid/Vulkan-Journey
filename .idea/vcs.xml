@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/out/build/x64-debug/_deps/glfw-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/out/build/x64-debug/_deps/glm-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/out/build/x64-debug/_deps/tinyobjloader-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/out/build/x64-release/_deps/glm-src" vcs="Git" />
+  </component>
+</project>
